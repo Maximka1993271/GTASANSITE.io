@@ -59,8 +59,8 @@
 		<div class="version-info" style="background: rgba(255, 255, 255, 0.05); padding: 15px; border-radius: 10px; margin-bottom: 15px; border-left: 4px solid #ffcc00;">
 			<p style="margin: 0; font-size: 1.1rem;"><strong>Обновлено 01.09.26</strong></p>
 			<p style="margin: 5px 0 0 0;">
-				Новая версия: выпущена для альфа-тестеров в ноябре (11-26) ! Версия, выпущенная месяц назад, теперь доступна для бета-тестеров, а версия, выпущенная два месяца назад, была доступна для всех желающих.<br>
-				Основные моменты: Новое небо, новые облака и новая вода — всё НАМНОГО лучше, чем раньше! Также включает цветовые фильтры SkyGfx (удалите SkyGfx) и внутриигровой графический редактор для настройки мода по вашему вкусу!
+				Новая версия: выпущена в декабре (12-26) для альфа-тестеров! А версия, выпущенная месяц назад, теперь доступна для бета-тестеров, и версия, выпущенная два месяца назад, была доступна для всех.<br>
+				В центре внимания: Масштабное обновление! Включает трассировку лучей, масштабирование и генерацию кадров (DLSS, FSR, XeSS), новую динамическую систему крови и стекла, автоматический шейдер снежного покрова, волны на пляжах, блики от линз GTA VI и многое другое.
 			</p>
 		</div>
 		</section>
@@ -138,6 +138,11 @@
                 </p>
 
                 <!-- 4 картинки (в столбец) -->
+				
+				<div class="promo-image grid-4 image-column">
+                    <img src="https://www.mixmods.com.br/wp-content/uploads/2026/11/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-optimized-500x209.jpg" 
+                         alt="Proper Shaders - SSGI" 
+                         loading="lazy">
                 <div class="promo-image grid-4 image-column">
                     <img src="https://www.mixmods.com.br/wp-content/uploads/2026/10/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-clouds-fog-500x209.jpg" 
                          alt="Proper Shaders - SSGI" 
@@ -171,6 +176,11 @@
                     </p>
                     <div class="promo-image" style="text-align: center;">
                         <img src="https://www.mixmods.com.br/wp-content/uploads/2026/11/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-pbr-shadermaps-normal-map-6-500x209.jpg" 
+                             alt="Proper Shaders - кат-сцена" 
+                             loading="lazy">
+                    </div>
+					<div class="promo-image" style="text-align: center;">
+                        <img src="https://www.mixmods.com.br/wp-content/uploads/2026/12/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-bullet-holes-blood-glass-shatter-break-500x281.jpg" 
                              alt="Proper Shaders - кат-сцена" 
                              loading="lazy">
                     </div>
@@ -290,6 +300,11 @@
 						 alt="Proper Shaders - симуляция океана" 
 						 loading="lazy">
 				</div>
+				<div class="promo-image" style="text-align: center;">
+					<img src="https://www.mixmods.com.br/wp-content/uploads/2026/12/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-shoreline-waves-beach-500x209.jpg" 
+						 alt="Proper Shaders - подводный вид воды" 
+						 loading="lazy">
+				</div>
 				<p class="description-block" style="text-align: center; max-width: 800px; margin: 15px auto;">
 					Шейдер воды, расширяющий границы возможностей DirectX 9: включает каустику, лучи света/боковые лучи, размытие и даже частичное погружение камеры в воду!
 				</p>
@@ -335,7 +350,9 @@
 							<li>Техника отложенного рендеринга (как в современных играх)</li>
 							<li>Попиксельное освещение (сотни оптимизированных динамических источников света)</li>
 							<li>Объемные световые лучи</li>
-							<li>Шейдерные карты (карта нормалей, карта шероховатости, карта металличности, карта параллаксного затенения). Легко адаптируются; потоковая передача.</li>
+							<li>Трассировка лучей для теней и отражений (необязательно; на демонстрационных изображениях и видео трассировка лучей не используется).</li>
+							<li>Масштабирование и генерация кадров для повышения FPS: DLSS, FSR, XeSS</li>
+							<li>Шейдерные карты (карта нормалей, карта шероховатости, карта металличности, карта параллаксного затенения, карты освещения). Легко адаптируются; транслируются потоком.</li>
 							<li>Динамические 4 каскадных попиксельных тени (PCSS от NVIDIA)</li>
 							<li>Техника мягкой теневой маски с гауссовым размытием</li>
 							<li>Экранное глобальное освещение с адаптивной оптикой.</li>
@@ -344,17 +361,21 @@
 							<li>Объемные облака</li>
 							<li>Объемный туман по высоте с эффектом солнечных лучей</li>
 							<li>Имитация динамических океанских волн (километровые волны от лодок и т. д.)</li>
+							<li>Имитация динамических волн на прибрежной полосе с возможностью серфинга.</li>
 							<li>Поверхность воды</li>
 							<li>Щелочные растворы для воды</li>
 							<li>Подводный</li>
 							<li>Проектор наклеек (заменяет стандартную систему наклеек, от ЦП к ГП)</li>
 							<li>Следы от пуль, оставшиеся после нанесения декалей PBR (включая скины и технику).</li>
+							<li>Динамические эффекты крови (анимированные брызги, капли, расширяющиеся лужи крови и т. д., в том числе на стенах).</li>
+							<li>Кровь, размазанная по автомобилям.</li>
 							<li>Окружающая окклюзия (SSAO, HBAO или собственный SSGI)</li>
-							<li>Имитация HDR с тональным отображением (ACES или Timothy)</li>
+							<li>Имитация HDR с тональным отображением (ACES, AgX или Timothy)</li>
 							<li>Композиция HDR и постобработка (исправляет цветовые полосы, особенно на темных участках).</li>
-							<li>ЛУТ</li>
-							<li>Саморазоблачение</li>
+							<li>LUT (для дня и ночи)</li>
+							<li>Автоматическая экспозиция / адаптация глаз</li>
 							<li>Цвести</li>
+							<li>Блики от экрана (звездообразная форма, вдохновленная GTA VI)</li>
 							<li>Солнечные лучи</li>
 							<li>SMAA с височной</li>
 							<li>Адаптивная резкость контраста AMD</li>
@@ -363,15 +384,19 @@
 							<li>PBR-шейдер неба с эффектом смешивания неба</li>
 							<li>Туман нового горизонта</li>
 							<li>Улучшенная борьба с Z-атаками</li>
+							<li>Плавное затухание с контролем детализации (LOD) и дизерингом (несколько оптимизаций и преимуществ рендеринга, как в современных играх).</li>
 							<li>Мягкие частицы</li>
-							<li>Оптимизированная трава, созданная с помощью экземпляров графического процессора, с деформацией при физическом касании и автоматическим уровнем детализации.</li>
+							<li>Оптимизированная трава с использованием экземпляров графического процессора, деформацией при физическом касании и автоматическим уровнем детализации.</li>
 							<li>Многопоточная процедурная генерация объектов и травы с большими расстояниями.</li>
 							<li>Шейдеры, подсвеченные направленным светом</li>
 							<li>Стохастическое процедурное текстурирование</li>
-							<li>Глобальные отражения в реальном времени</li>
-							<li>Мировые осадки на поверхности Земли</li>
-							<li>эффект выпадения дождя</li>
+							<li>Глобальные отражения в реальном времени с использованием кубической карты</li>
+							<li>Мировая поверхность осадков (с прорезанным небом)</li>
+							<li>Эффект дождя (с обрезанным небом)</li>
+							<li>Эффект капель дождя (с учетом динамических сил ветра, преломления и т. д.).</li>
+							<li>Снежный покров и эффект снегопада (с вырезом неба)</li>
 							<li>Шейдеры для транспортных средств (PBR, линза Френеля, эффект дождя)</li>
+							<li>Стекло разбивается и рассыпается на осколки при динамическом кластерном разрушении.</li>
 							<li>Объёмные инверсионные следы от самолётов</li>
 							<li>Анимированный шейдер ветра</li>
 							<li>Анимированный пикап сияет</li>
@@ -406,6 +431,10 @@
                 <!-- Картинка после прогресса -->
                 <div class="promo-image" style="text-align: center; margin-top: 30px;">
                     <img src="https://www.mixmods.com.br/wp-content/uploads/2026/11/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-water-clouds-sky-sunset-orange-500x209.jpg" 
+                         loading="lazy">
+                </div>
+				<div class="promo-image" style="text-align: center; margin-top: 30px;">
+                    <img src="https://www.mixmods.com.br/wp-content/uploads/2026/11/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-snow-coverage-winter-500x209.jpg" 
                          loading="lazy">
                 </div>
 
@@ -452,7 +481,7 @@
 
                 <!-- Кнопка скачивания -->
                 <div class="button-container" style="text-align: center; margin-top: 30px;">
-                    <a href="https://sharemods.com/2l8f1qizsh9c/SA_-_Proper_Shaders_09-26___40_b5tyubu3t__41_.zip.html" 
+                    <a href="https://sharemods.com/tpnxzndn3kjd/SA_-_Proper_Shaders_10-26___40_uq5tu9ynf__41_.zip.html" 
                        target="_blank" 
                        rel="noopener noreferrer" 
                        class="download-link">
